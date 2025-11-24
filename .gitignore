@@ -1,0 +1,32 @@
+# Sensitive configuration files
+config/config.php
+config/database.php
+
+# Upload directories (don't commit uploaded files)
+uploads/
+uploads/photos/
+
+# Logs and temporary files
+*.log
+email_debug.log
+php_error.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database dumps (local only)
+*.sql
+database/schema.sql
+
+# Test files
+test_smtp_connection.php
+simple_email_test.php
+detailed_email_test.php
+test_email.php
